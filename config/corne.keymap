@@ -27,6 +27,27 @@
             hold-trigger-on-release;
             hold-trigger-key-positions = <0 1 2 3 4 5 12 13 14 15 16 17 24 25 26 27 28 29 36 37 38 39 40 41>;
         };
+        // Space on tap, shift on hold. No require-prior-idle-ms here: it would force a tap
+        // (second space) whenever shift is pressed right after typing a space.
+        // tcl has no hold-trigger-key-positions, so left shift works with letters on both hands.
+        tcl: tcl {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            bindings = <&kp>, <&kp>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <120>;
+        };
+        tcr: tcr {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            bindings = <&kp>, <&kp>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <120>;
+            hold-trigger-on-release;
+            hold-trigger-key-positions = <0 1 2 3 4 5 12 13 14 15 16 17 24 25 26 27 28 29 36 37 38 39 40 41>;
+        };
         smart_num: smart_num {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -77,7 +98,7 @@
 &kp TAB       &kp Q         &kp W         &kp E           &kp R         &kp T         &kp Y         &kp U         &kp I         &kp O         &kp P         &bs_del
 &gresc        &hml LCTRL A  &hml LALT S   &hml LSHFT D    &hml LGUI F   &kp G         &kp H         &hmr RGUI J   &hmr RSHFT K  &hmr LALT L   &hmr RCTRL SEMI &kp ENTER
 &open_bracket &kp Z         &kp X         &kp C           &kp V         &kp B         &kp N         &kp M         &kp COMMA     &kp DOT       &kp SLASH     &close_bracket
-                                          &mt LSHFT SPACE &lt 1 MINUS   &lt 2 SQT     &mt RSHFT SPACE &trans        &trans
+                                          &tcl LSHFT SPACE &lt 1 MINUS   &lt 2 SQT     &tcr RSHFT SPACE &trans        &trans
             >;
         };
 
@@ -114,7 +135,6 @@
 };
 
 &lt         { flavor = "balanced"; tapping-term-ms = <200>; quick-tap-ms = <175>; };
-&mt         { flavor = "tap-preferred"; tapping-term-ms = <220>; quick-tap-ms = <220>; hold-trigger-key-positions = <0>; };
 &caps_word  { /delete-property/ ignore-modifiers; };
 
 / { chosen { zmk,physical-layout = &foostan_corne_6col_layout; }; };
