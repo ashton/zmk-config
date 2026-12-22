@@ -145,10 +145,10 @@
         base_lin {
             display-name = "DEFL";
             bindings = <
-&kp TAB        &kp Q        &kp W        &kp E                &kp R         &kp T     &kp Y  &kp U         &kp I                &kp O             &kp P           &bs_del
-&gresc         &hml LGUI A  &hml LALT S  &hml LA(LC(LGUI)) D  &hml LCTRL F  &kp G     &kp H  &hmr RCTRL J  &hmr LA(LC(RGUI)) K  &hmr LALT L       &hmr RGUI SEMI  &kp ENTER
-&open_bracket  &kp Z        &kp X        &kp C                &kp V         &kp B     &kp N  &kp M         &kp COMMA            &kp DOT           &kp SLASH       &close_bracket
-                                         &tcl LSHIFT SPACE    &lt 1 MINUS   &kp LGUI         &kp LCTRL     &lt 2 SQT            &tcr RSHFT SPACE
+&kp TAB           &kp Q        &kp W        &kp E                &kp R         &kp T     &kp Y  &kp U         &kp I                &kp O             &kp P           &bs_del
+&gresc            &hml LGUI A  &hml LALT S  &hml LA(LC(LGUI)) D  &hml LCTRL F  &kp G     &kp H  &hmr RCTRL J  &hmr LA(LC(RGUI)) K  &hmr LALT L       &hmr RGUI SEMI  &kp ENTER
+&kp LEFT_BRACKET  &kp Z        &kp X        &kp C                &kp V         &kp B     &kp N  &kp M         &kp COMMA            &kp DOT           &kp SLASH       &kp RIGHT_BRACKET
+                                            &tcl LSHIFT SPACE    &lt 1 MINUS   &kp LGUI         &kp LCTRL     &lt 2 SQT            &tcr RSHFT SPACE
             >;
         };
 
@@ -156,8 +156,8 @@
             display-name = "SYML";
             bindings = <
 &swapper_lin  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)     &kp LS(N7)    &kp LS(N8)    &kp LS(N9)    &kp LS(N0)  &kp EQUAL
-&kp GRAVE     &trans      &trans      &trans      &trans      &caps_word  &kp GRAVE      &kp LS(LBKT)  &kp LS(RBKT)  &trans        &trans      &kp PLUS
-&trans        &trans      &trans      &kp LT      &kp GT      &kp EQUAL   &kp LS(EQUAL)  &kp LBKT      &kp RBKT      &kp LS(BSLH)  &kp BSLH    &trans
+&kp GRAVE     &trans      &trans      &trans      &trans      &caps_word  &kp GRAVE      &kp LS(N9)    &kp LS(N0)    &trans        &trans      &kp PLUS
+&trans        &trans      &trans      &kp LT      &kp GT      &kp EQUAL   &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(BSLH)  &kp BSLH    &trans
                                       &trans      &none       &trans                     &trans        &mo 3         &trans
             >;
         };
@@ -185,10 +185,10 @@
         base_mac {
             display-name = "DEFM";
             bindings = <
-&kp TAB        &kp Q         &kp W        &kp E              &kp R        &kp T     &kp Y  &kp U        &kp I         &kp O             &kp P            &bs_del
-&gresc         &hml LCTRL A  &hml LALT S  &hml LSHFT D       &hml LGUI F  &kp G     &kp H  &hmr RGUI J  &hmr RSHFT K  &hmr LALT L       &hmr RCTRL SEMI  &kp ENTER
-&open_bracket  &kp Z         &kp X        &kp C              &kp V        &kp B     &kp N  &kp M        &kp COMMA     &kp DOT           &kp SLASH        &close_bracket
-                                          &tcl LSHIFT SPACE  &lt 5 MINUS  &kp LGUI         &kp LCTRL    &lt 6 SQT     &tcr RSHFT SPACE
+&kp TAB           &kp Q         &kp W        &kp E              &kp R        &kp T     &kp Y  &kp U        &kp I         &kp O             &kp P            &bs_del
+&gresc            &hml LCTRL A  &hml LALT S  &hml LSHFT D       &hml LGUI F  &kp G     &kp H  &hmr RGUI J  &hmr RSHFT K  &hmr LALT L       &hmr RCTRL SEMI  &kp ENTER
+&kp LEFT_BRACKET  &kp Z         &kp X        &kp C              &kp V        &kp B     &kp N  &kp M        &kp COMMA     &kp DOT           &kp SLASH        &kp RIGHT_BRACKET
+                                             &tcl LSHIFT SPACE  &lt 5 MINUS  &kp LGUI         &kp LCTRL    &lt 6 SQT     &tcr RSHFT SPACE
             >;
         };
 
@@ -196,8 +196,8 @@
             display-name = "SYMM";
             bindings = <
 &swapper_mac  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)     &kp LS(N7)    &kp LS(N8)    &kp LS(N9)    &kp LS(N0)  &kp EQUAL
-&kp GRAVE     &trans      &trans      &trans      &trans      &caps_word  &kp GRAVE      &kp LS(LBKT)  &kp LS(RBKT)  &trans        &trans      &kp PLUS
-&trans        &trans      &trans      &kp LT      &kp GT      &kp EQUAL   &kp LS(EQUAL)  &kp LBKT      &kp RBKT      &kp LS(BSLH)  &kp BSLH    &trans
+&kp GRAVE     &trans      &trans      &trans      &trans      &caps_word  &kp GRAVE      &kp LS(N9)    &kp LS(N0)    &trans        &trans      &kp PLUS
+&trans        &trans      &trans      &kp LT      &kp GT      &kp EQUAL   &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(BSLH)  &kp BSLH    &trans
                                       &trans      &none       &trans                     &trans        &mo 7         &trans
             >;
         };
