@@ -33,3 +33,15 @@ include:
     cmake-args: -DCONFIG_ZMK_STUDIO=y
   - board: seeeduino_xiao_ble
     shield: toucan_right rgbled_adapter
+  # TBK Mini: corne matrix + tbk_mini physical layout (github.com/tupinikeebs/tbk_mini_zmk).
+  # KEYMAP_FILE is explicit because ZMK would otherwise choose corne.keymap,
+  # which references the corne layouts that the tbk_mini shield deletes.
+  - board: nice_nano_v2
+    shield: corne_left tbk_mini
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DKEYMAP_FILE=${base_dir}/config/tbk_mini.keymap
+    artifact-name: tbk_mini_left
+  - board: nice_nano_v2
+    shield: corne_right tbk_mini
+    cmake-args: -DKEYMAP_FILE=${base_dir}/config/tbk_mini.keymap
+    artifact-name: tbk_mini_right
